@@ -2,7 +2,11 @@
 
 ## 2025
 
-🤷
+- **Droider of the Year**: Yeetdom
+- **Most Likely to get Arrested**: Alfredo
+- **Deserves to Win a Category**: girlthing
+- **Mod's Choice**: Ivee
+- **Droider Moment of the Year**: Underscore's return
 
 ## 2024
 
