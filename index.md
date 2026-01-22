@@ -16,7 +16,7 @@
 
 ## 2023
 
-- **Droider of the Year**: Cremé
+- **Droider of the Year**: Cremè
 - **Most Helpful Droider**: 2arah
 - **Droider Moment of the Year**: Nook's Google incident
 
