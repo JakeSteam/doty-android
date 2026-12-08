@@ -1,5 +1,11 @@
 # [Droider](https://androiddiscord.com) of the Year
 
+[![](/doty.png)](/doty.png)
+
+## 2026
+
+- Coming soon :-)
+
 ## 2025
 
 - **Droider of the Year**: Yeetdom
